@@ -1,0 +1,111 @@
+Dates and topics are subject to change. Reading is assigned on the day specified, and will be discussed in the following class. All assignments are submitted via Gradescope.
+
+8/31/2020: Introduction 
+* Reading: NBFMG Chapter 0
+* [Lecture slides](https://github.com/matthewdgreen/blockchains/blob/master/Slides/Lecture0.pdf)
+
+9/2/2020: Crypto background 
+* Reading: NBFMG Chapter 1
+* Reading: [Mihir's Notes](https://cseweb.ucsd.edu/~mihir/cse207/w-hash.pdf)
+* **Assignment 1 is out**
+
+9/7/2020: Consensus protocols, Towards Bitcoin 
+* Reading: [Back: Hashcash](http://www.hashcash.org/papers/hashcash.pdf) 
+* Reading: [Nakamoto: Bitcoin whitepaper](https://bitcoin.org/bitcoin.pdf)
+
+9/9/2020: Bitcoin 
+* Reading: [Lamport: The Part Time Parliament](https://lamport.azurewebsites.net/pubs/lamport-paxos.pdf)
+* Reading (reference): [Bitcoin Blockchain Developer Guide](https://bitcoin.org/en/developer-guide#block-chain)
+* [Lecture slides](https://github.com/maxzinkus/BlockchainsAndCryptocurrencies-Spring2019/blob/master/slides/Lecture3.pdf)
+
+9/14/2020: Bitcoin transaction format and key management 
+* Reading: [Eyal, Sirer: Selfish Mining paper](https://www.cs.cornell.edu/~ie53/publications/btcProcFC.pdf)
+* Reading: [Hanke: ASICBoost White Paper](https://arxiv.org/pdf/1604.00575.pdf)
+
+9/16/2020: Key-Management, Mining and Attacks 
+* Reading: [Ethereum Yellow Paper](https://ethereum.github.io/yellowpaper/paper.pdf)
+* Reading: [Introduction to Smart Contracts](https://solidity.readthedocs.io/en/v0.5.3/introduction-to-smart-contracts.html)
+* [Lecture slides](https://github.com/maxzinkus/BlockchainsAndCryptocurrencies-Spring2019/blob/master/slides/Lecture5.pptx)
+* **Assignment 1 is due Thursday 9/17 at 11:59pm**
+
+9/21/2020: Ethereum 1
+* Reading: [Szabo: Smart Contracts](http://www.fon.hum.uva.nl/rob/Courses/InformationInSpeech/CDROM/Literature/LOTwinterschool2006/szabo.best.vwh.net/smart.contracts.html)
+* Reading: [Merkle Patricia Trees](https://github.com/ethereum/wiki/wiki/Patricia-Tree)
+* Reading: [Analysis of the DAO exploit](http://hackingdistributed.com/2016/06/18/analysis-of-the-dao-exploit/)
+* **Assignment 2 is out**
+
+9/23/2020: Ethereum 2 & Smart Contracts
+* Reading: [Ethereum is a Dark Forest](https://medium.com/@danrobinson/ethereum-is-a-dark-forest-ecc5f0505dff)
+* Reading: [Reverse Engineering CryptoKitties](https://medium.com/@aidobreen/how-does-cryptokitties-co-work-e5071c0abf73)
+* **Project groups & Topics due Friday 9/25 11:59pm (one page proposal)**
+
+9/28/2020: Ethereum 3 & Smart Contracts
+
+9/28/2020: Smart Contracts 
+
+9/30/2020: Anonymity & Privacy 
+* Reading: [Zerocoin paper](http://zerocoin.org/media/pdf/ZerocoinOakland.pdf)
+* Reading: [Maxwell: CoinJoin](https://bitcointalk.org/index.php?topic=279249.0)
+* Optional reading: [CoinJoin precursors](https://bitcointalk.org/index.php?topic=150681.0)
+
+10/5/2020: Anonymity & Privacy II 
+* Reading: [Transaction tracing in Ransomware Payments](https://arxiv.org/pdf/1804.04080.pdf)
+* Reading: [Ethereum Sharding FAQ](https://github.com/ethereum/wiki/wiki/Sharding-FAQs)
+* Optional reading: [TumbleBit](https://eprint.iacr.org/2016/575.pdf)
+* Optional reading: [Zero knowledge proofs, an illustrated primer (blog post)](https://blog.cryptographyengineering.com/2014/11/27/zero-knowledge-proofs-illustrated-primer/)
+
+10/7/2020: Scaling cryptocurrencies I (payment channels, state channels) (AJ)
+* Reading: NBFMG Chapter 8
+* **Assignment 2 is due 10/8 by 11:59pm**
+
+10/12/2020: Scaling cryptocurrencies II (sharding, alternative blockchains) 
+* Reading: [Poon, Dryja: Lightning Network](https://lightning.network/lightning-network-paper.pdf)
+* Reading: [Pass, Shi: Thunderella](https://eprint.iacr.org/2017/913.pdf)
+
+10/14/2020: Scaling cryptocurrencies III (rollup)
+
+10/19/2020: Alternative Mining Puzzles 
+* Reading: [Algorand](https://people.csail.mit.edu/nickolai/papers/gilad-algorand-eprint.pdf)
+* Reading: [Micali's Byzantine Agreement](https://people.csail.mit.edu/silvio/Selected%20Scientific%20Papers/Distributed%20Computation/BYZANTYNE%20AGREEMENT%20MADE%20TRIVIAL.pdf)
+
+
+10/21/2020: Proof of stake 
+* Reading: [Snowflake to Avalanche](https://ipfs.io/ipfs/QmUy4jh5mGNZvLkjies1RWM4YuvJh5o2FYopNPVYwrRVGV)
+* **Project midterm progress report due 10/23, 11:59pm**
+
+10/26/2020: Guest lecture: Ted Yin, Avalanche Labs
+* Reading: [Secure Computation with Penalties](https://eprint.iacr.org/2014/129.pdf)
+* Reading: [Fairness from Public Bulletin Boards](https://eprint.iacr.org/2017/1091.pdf)
+* **Assignment 3 is out**
+
+10/28/2020: Blockchains applications I 
+* Reading: NBFMG Chapter 9
+
+11/2/2020: Blockchains applications II
+
+11/4/2020: DeFi I
+
+11/9/2020: DeFi II
+
+11/11/2020: Blockchain disasters 
+* Reading: [Proofs of Space](https://eprint.iacr.org/2013/796.pdf)
+* Reading: [Chia](https://www.chia.net/)
+
+11/16/2020: TBD
+
+11/18/2020: TBD
+
+11/23/2020: TBD
+
+11/25/2020: TBD
+
+11/30/2020: Presentations
+
+12/2/2020: Presentations
+
+12/7/2020: Presentations
+**FINAL PROJECT REPORTS DUE 11:59pm**
+
+12/9/2020: Presentations
+
+
