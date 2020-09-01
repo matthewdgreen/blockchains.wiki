@@ -3,6 +3,7 @@ Dates and topics are subject to change. Reading is assigned on the day specified
 8/31/2020: Introduction 
 * Reading: NBFMG Chapter 0
 * [Lecture slides](https://github.com/matthewdgreen/blockchains/blob/master/Slides/Lecture0.pdf)
+* [Cloud recording](https://wse.zoom.us/rec/share/uZRcdevvqXlOH6fxsV_WXZ4rRtreX6a82yVI-PYPz07NCVjMi7oVmTvjF1wBjrgo?startTime=1598888840000)
 
 9/2/2020: Crypto background 
 * Reading: NBFMG Chapter 1
