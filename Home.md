@@ -10,11 +10,11 @@ Time: 12:00pm-1:15 pm Monday and Wednesday
 Location: TBD (online)
 
 * Instructor Office Hours: Weds 2-3pm (Online)
-* TA Office Hours: TBD (Online)
+* TA Office Hours: Thurs 9-10:30am (Online: https://JHUBlueJays.zoom.us/j/94431334486?pwd=MUlOa2ZZWDZocGNxZ2N4ZDN meVdxZz09)
 * Grading: Assignments and Exams (60%), Project (40%)
 
 TA: Gijs van Laer
-* Email: gijs.vanlaer at gmail.com
+* Email: gijs.vanlaer at jhu.edu
 
 Discussion Board: [Piazza] (piazza.com/jhu/fall2020/en601441641)
 
