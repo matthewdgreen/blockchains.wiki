@@ -1,4 +1,4 @@
-Due: Thursday 09/24/2020 at 11:59pm
+Due: Thursday 09/24/2020 at 11:59pm (Note: You have a total of 4 late days that you can divide among the different assignments)
 
 This assignment exists of two portions, the first part includes 4 questions that you have to answer. Type out your answers, we don't take handwritten answers. Also, don't write books, answers should be concise and definitely shouldn't be longer than 1 page. 
 
