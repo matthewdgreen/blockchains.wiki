@@ -7,8 +7,8 @@ Dates and topics are subject to change. Reading is assigned on the day specified
 
 9/2/2020: Crypto background 
 * Reading: NBFMG Chapter 1
-* Reading: [Mihir's Notes](https://cseweb.ucsd.edu/~mihir/cse207/w-hash.pdf)
-* **Assignment 1 is out**
+* Reading: [Mihir's Notes (Chap 8 only)](https://cseweb.ucsd.edu/~mihir/papers/gb.pdf)
+* **[Assignment 1](https://github.com/matthewdgreen/blockchains/wiki/Assignment-1) is out**
 
 9/7/2020: Labor day, no class
 
