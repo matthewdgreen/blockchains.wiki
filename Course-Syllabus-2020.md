@@ -68,16 +68,16 @@ Dates and topics are subject to change. Reading is assigned on the day specified
 * Reading: [Pass, Shi: Thunderella](https://eprint.iacr.org/2017/913.pdf)
 
 10/21/2020: Scaling cryptocurrencies III (rollup)
+* Reading: [Snowflake to Avalanche](https://ipfs.io/ipfs/QmUy4jh5mGNZvLkjies1RWM4YuvJh5o2FYopNPVYwrRVGV)
 
-10/26/2020: Alternative Mining Puzzles 
+10/26/2020: Guest lecture: Ted Yin, Avalanche Labs
 * Reading: [Algorand](https://people.csail.mit.edu/nickolai/papers/gilad-algorand-eprint.pdf)
 * Reading: [Micali's Byzantine Agreement](https://people.csail.mit.edu/silvio/Selected%20Scientific%20Papers/Distributed%20Computation/BYZANTYNE%20AGREEMENT%20MADE%20TRIVIAL.pdf)
 
-10/28/2020: Proof of stake 
-* Reading: [Snowflake to Avalanche](https://ipfs.io/ipfs/QmUy4jh5mGNZvLkjies1RWM4YuvJh5o2FYopNPVYwrRVGV)
+10/28/2020: Alternative Mining Puzzles 
 * **Project midterm progress report due 10/23, 11:59pm**
 
-11/2/2020: Guest lecture: Ted Yin, Avalanche Labs
+11/2/2020: Proof of stake 
 * Reading: [Secure Computation with Penalties](https://eprint.iacr.org/2014/129.pdf)
 * Reading: [Fairness from Public Bulletin Boards](https://eprint.iacr.org/2017/1091.pdf)
 * **Assignment 3 is out**
