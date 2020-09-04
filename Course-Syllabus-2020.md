@@ -7,7 +7,7 @@ Dates and topics are subject to change. Reading is assigned on the day specified
 
 9/2/2020: Crypto background 
 * Reading: NBFMG Chapter 1
-* Reading: [Mihir's Notes (Chap 8 only)](https://cseweb.ucsd.edu/~mihir/papers/gb.pdf)
+* Reading: [Shafi + Mihir's Notes (Chap 8 only)](https://cseweb.ucsd.edu/~mihir/papers/gb.pdf)
 * [Lecture slides](https://github.com/matthewdgreen/blockchains/blob/master/Slides/Lecture1.pdf)
 * [Cloud recording](https://wse.zoom.us/rec/share/MttusIHC7F9KblLTUz7PxKsBS4gTpksz9CUUTwRcVgmXelf4px0fXJtIGS75okY-.8UKinBg0lADxZs5W?startTime=1599061374000)
 * **[Assignment 1](https://github.com/matthewdgreen/blockchains/wiki/Assignment-1) is out**
