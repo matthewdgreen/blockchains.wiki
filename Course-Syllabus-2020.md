@@ -17,6 +17,7 @@ Dates and topics are subject to change. Reading is assigned on the day specified
 9/9/2020: Consensus protocols, Towards Bitcoin 
 * Reading: [Back: Hashcash](http://www.hashcash.org/papers/hashcash.pdf) 
 * Reading: [Nakamoto: Bitcoin whitepaper](https://bitcoin.org/bitcoin.pdf)
+* Optional reading: [Dwork & Naor: Puzzles](https://github.com/matthewdgreen/blockchains/blob/master/Papers/DworkNaorPuzzles.pdf)
 
 9/14/2020: Bitcoin 
 * Reading: [Lamport: The Part Time Parliament](https://lamport.azurewebsites.net/pubs/lamport-paxos.pdf)
