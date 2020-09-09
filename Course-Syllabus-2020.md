@@ -18,11 +18,12 @@ Dates and topics are subject to change. Reading is assigned on the day specified
 * Reading: [Nakamoto: Bitcoin whitepaper](https://bitcoin.org/bitcoin.pdf)
 * Reading: [Back: Hashcash](http://www.hashcash.org/papers/hashcash.pdf) 
 * Optional reading: [Dwork & Naor: Pricing via processing or combatting junk mail](https://raw.githubusercontent.com/matthewdgreen/blockchains/master/Papers/DworkNaorPuzzles.pdf)
+* [Lecture slides](https://github.com/matthewdgreen/blockchains/blob/master/Slides/Lecture2.pdf)
+* [Cloud recording](https://wse.zoom.us/rec/share/-BgfwkzXb-C_IFTR7Mb8gCpKkjyXe9UIeIOCTOMkj4yLf-MCt8Cxjcnxr-C-c_LO.N83VAg2qos3si_P6?startTime=1599666741000)
 
 9/14/2020: Bitcoin 
 * Reading: [Lamport: The Part Time Parliament](https://lamport.azurewebsites.net/pubs/lamport-paxos.pdf)
 * Reading (reference): [Bitcoin Blockchain Developer Guide](https://bitcoin.org/en/developer-guide#block-chain)
-* [Lecture slides](https://github.com/maxzinkus/BlockchainsAndCryptocurrencies-Spring2019/blob/master/slides/Lecture3.pdf)
 
 9/16/2020: Bitcoin transaction format and key management 
 * Reading: [Eyal, Sirer: Selfish Mining paper](https://www.cs.cornell.edu/~ie53/publications/btcProcFC.pdf)
