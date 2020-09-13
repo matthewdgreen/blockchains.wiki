@@ -23,7 +23,7 @@ Dates and topics are subject to change. Reading is assigned on the day specified
 
 9/14/2020: Bitcoin 
 * Reading: [Lamport: The Part Time Parliament](https://lamport.azurewebsites.net/pubs/lamport-paxos.pdf)
-* Reading (reference): [Bitcoin Blockchain Developer Guide](https://bitcoin.org/en/developer-guide#block-chain)
+* Reading: [Qureshi: The Bitcoin P2P network](https://nakamoto.com/bitcoins-p2p-network/)
 * Optional reading: [CVE-2018-17145](https://invdos.net/paper/CVE-2018-17145.pdf)
 
 9/16/2020: Bitcoin transaction format and key management 
