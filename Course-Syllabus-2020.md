@@ -24,6 +24,7 @@ Dates and topics are subject to change. Reading is assigned on the day specified
 9/14/2020: Bitcoin 
 * Reading: [Lamport: The Part Time Parliament](https://lamport.azurewebsites.net/pubs/lamport-paxos.pdf)
 * Reading (reference): [Bitcoin Blockchain Developer Guide](https://bitcoin.org/en/developer-guide#block-chain)
+* Optional reading: [CVE-2018-17145](https://invdos.net/paper/CVE-2018-17145.pdf)
 
 9/16/2020: Bitcoin transaction format and key management 
 * Reading: [Eyal, Sirer: Selfish Mining paper](https://www.cs.cornell.edu/~ie53/publications/btcProcFC.pdf)
