@@ -43,12 +43,12 @@ Dates and topics are subject to change. Reading is assigned on the day specified
 9/28/2020: Ethereum 2 & Smart Contracts
 * Reading: [Ethereum is a Dark Forest](https://medium.com/@danrobinson/ethereum-is-a-dark-forest-ecc5f0505dff)
 * Reading: [Reverse Engineering CryptoKitties](https://medium.com/@aidobreen/how-does-cryptokitties-co-work-e5071c0abf73)
-* **Project groups & Topics due Friday 9/25 11:59pm (one page proposal)**
 * **Assignment 2 is out**
 
 9/30/2020: Ethereum 3 & Smart Contracts
 
 10/5/2020: Smart Contracts 
+* **Project groups & Topics due Friday 10/8 11:59pm (one page proposal)**
 
 10/7/2020: Anonymity & Privacy 
 * Reading: [Zerocoin paper](http://zerocoin.org/media/pdf/ZerocoinOakland.pdf)
