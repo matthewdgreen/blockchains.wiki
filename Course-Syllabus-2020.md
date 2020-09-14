@@ -77,7 +77,7 @@ Dates and topics are subject to change. Reading is assigned on the day specified
 * Reading: [Micali's Byzantine Agreement](https://people.csail.mit.edu/silvio/Selected%20Scientific%20Papers/Distributed%20Computation/BYZANTYNE%20AGREEMENT%20MADE%20TRIVIAL.pdf)
 
 10/28/2020: Alternative Mining Puzzles 
-* **Project midterm progress report due 10/23, 11:59pm**
+* **Project midterm progress report due 10/30, 11:59pm**
 
 11/2/2020: Proof of stake 
 * Reading: [Secure Computation with Penalties](https://eprint.iacr.org/2014/129.pdf)
