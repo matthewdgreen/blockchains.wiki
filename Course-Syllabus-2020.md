@@ -25,6 +25,8 @@ Dates and topics are subject to change. Reading is assigned on the day specified
 * Reading: [Lamport: The Part Time Parliament](https://lamport.azurewebsites.net/pubs/lamport-paxos.pdf)
 * Reading: [Qureshi: The Bitcoin P2P network](https://nakamoto.com/bitcoins-p2p-network/)
 * Optional reading: [CVE-2018-17145](https://invdos.net/paper/CVE-2018-17145.pdf)
+* [Lecture slides](https://github.com/matthewdgreen/blockchains/blob/master/Slides/Lecture3.pdf)
+* [Cloud recording](https://wse.zoom.us/rec/share/k_u6cJQj60TTVhr1UTWlYm-6hpXUnfodjK-uxUNVmlqiDGPzpLZTR1pqi1ME7yFv.sX6i_MnIiY7O6Nx1?startTime=1600098916000)
 
 9/16/2020: Bitcoin transaction format and key management 
 * Reading: [Eyal, Sirer: Selfish Mining paper](https://www.cs.cornell.edu/~ie53/publications/btcProcFC.pdf)
