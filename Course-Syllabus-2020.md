@@ -31,6 +31,8 @@ Dates and topics are subject to change. Reading is assigned on the day specified
 9/16/2020: Bitcoin transaction format and key management 
 * Reading: [Eyal, Sirer: Selfish Mining paper](https://www.cs.cornell.edu/~ie53/publications/btcProcFC.pdf)
 * Reading: [Hanke: ASICBoost White Paper](https://arxiv.org/pdf/1604.00575.pdf)
+* [Lecture slides](https://github.com/matthewdgreen/blockchains/blob/master/Slides/Lecture4.pdf)
+* [Cloud recording](https://wse.zoom.us/rec/share/uD7z-SbwrGZaWXRlJ6SIiyLuIgYM5IsBRL2axbHK5Aa_fmamKaf7EVGaqph8X7Cu.83BJKP4EdzpITIWJ?startTime=1600271760000)
 
 9/21/2020: Key-Management, Mining and Attacks 
 * Reading: [Ethereum Yellow Paper](https://ethereum.github.io/yellowpaper/paper.pdf)
