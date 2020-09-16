@@ -21,7 +21,7 @@ Dates and topics are subject to change. Reading is assigned on the day specified
 * [Lecture slides](https://github.com/matthewdgreen/blockchains/blob/master/Slides/Lecture2.pdf)
 * [Cloud recording](https://wse.zoom.us/rec/share/-BgfwkzXb-C_IFTR7Mb8gCpKkjyXe9UIeIOCTOMkj4yLf-MCt8Cxjcnxr-C-c_LO.N83VAg2qos3si_P6?startTime=1599666741000)
 
-9/14/2020: Bitcoin 
+9/14/2020: Consensus, towards Bitcoin 
 * Reading: [Lamport: The Part Time Parliament](https://lamport.azurewebsites.net/pubs/lamport-paxos.pdf)
 * Reading: [Qureshi: The Bitcoin P2P network](https://nakamoto.com/bitcoins-p2p-network/)
 * Optional reading: [CVE-2018-17145](https://invdos.net/paper/CVE-2018-17145.pdf)
@@ -34,24 +34,24 @@ Dates and topics are subject to change. Reading is assigned on the day specified
 * [Lecture slides](https://github.com/matthewdgreen/blockchains/blob/master/Slides/Lecture4.pdf)
 * [Cloud recording](https://wse.zoom.us/rec/share/uD7z-SbwrGZaWXRlJ6SIiyLuIgYM5IsBRL2axbHK5Aa_fmamKaf7EVGaqph8X7Cu.83BJKP4EdzpITIWJ?startTime=1600271760000)
 
-9/21/2020: Key-Management, Mining and Attacks 
+9/21/2020: Bitcoin: transaction format and key management
 * Reading: [Ethereum Yellow Paper](https://ethereum.github.io/yellowpaper/paper.pdf)
 * Reading: [Introduction to Smart Contracts](https://solidity.readthedocs.io/en/v0.5.3/introduction-to-smart-contracts.html)
 
-9/23/2020: Ethereum 1
+9/23/2020: Bitcoin Key-Management, Mining and Attacks 
 * Reading: [Szabo: Smart Contracts](http://www.fon.hum.uva.nl/rob/Courses/InformationInSpeech/CDROM/Literature/LOTwinterschool2006/szabo.best.vwh.net/smart.contracts.html)
 * Reading: [Merkle Patricia Trees](https://github.com/ethereum/wiki/wiki/Patricia-Tree)
 * Reading: [Analysis of the DAO exploit](http://hackingdistributed.com/2016/06/18/analysis-of-the-dao-exploit/)
 * **Assignment 1 is due Thursday 9/24 at 11:59pm**
 
-9/28/2020: Ethereum 2 & Smart Contracts
+9/28/2020: Ethereum 1 & Smart Contracts
 * Reading: [Ethereum is a Dark Forest](https://medium.com/@danrobinson/ethereum-is-a-dark-forest-ecc5f0505dff)
 * Reading: [Reverse Engineering CryptoKitties](https://medium.com/@aidobreen/how-does-cryptokitties-co-work-e5071c0abf73)
 * **Assignment 2 is out**
 
-9/30/2020: Ethereum 3 & Smart Contracts
+9/30/2020: Ethereum 2 & Smart Contracts
 
-10/5/2020: Smart Contracts 
+10/5/2020: Ethereum 3 & Smart Contracts 
 * **Project groups & Topics due Friday 10/8 11:59pm (one page proposal)**
 
 10/7/2020: Anonymity & Privacy 
