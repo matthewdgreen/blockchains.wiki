@@ -12,3 +12,4 @@ This list is partial and will expand over time
 * Study of decentralized exchanges. How do these work, what are the weak points. What improvements can we make?
 * De-anonymization techniques for Zcash and Monero. What's the state of the art, what can you learn? How about active attacks?
 * Study techniques for preventing theft at exchanges. What improvements could you propose?
+* Algorithmic stablecoins. How do these work, how vulnerable are they, what could you do to improve them?
