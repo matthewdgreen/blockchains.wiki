@@ -8,4 +8,5 @@ This list is partial and will expand over time
 * There are several "rollup" solutions being examined in Bitcoin. Analyze one in detail.
 * Can we build environmentally friendly blockchains? (What's been done? What can we improve?)
 * Overview of theoretical definitions of blockchains (or public ledgers)? What's the best definition at this point, does it cover all blockchains?
+* Solutions for fees on Ethereum. There are some ideas like GasToken and AnySender. Pick some and examine them or propose improvements.
 * Study of decentralized exchanges. How do these work, what are the weak points. What improvements can we make?
