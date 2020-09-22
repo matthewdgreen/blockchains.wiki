@@ -37,6 +37,8 @@ Dates and topics are subject to change. Reading is assigned on the day specified
 9/21/2020: Bitcoin: transaction format and key management
 * Reading: [Ethereum Yellow Paper](https://ethereum.github.io/yellowpaper/paper.pdf)
 * Reading: [Introduction to Smart Contracts](https://solidity.readthedocs.io/en/v0.5.3/introduction-to-smart-contracts.html)
+* [Lecture slides](https://github.com/matthewdgreen/blockchains/blob/master/Slides/Lecture5.pdf)
+* [Cloud recording](https://wse.zoom.us/rec/share/daLIruemw76G-9ZuDeKXJyv4SS17Bf9DOj-c-6DcafmTB-SUqujN8re8o8hfteDZ.F0geEbzMDK2jkmHp?startTime=1600703752000)
 
 9/23/2020: Bitcoin Key-Management, Mining and Attacks 
 * Reading: [Szabo: Smart Contracts](http://www.fon.hum.uva.nl/rob/Courses/InformationInSpeech/CDROM/Literature/LOTwinterschool2006/szabo.best.vwh.net/smart.contracts.html)
