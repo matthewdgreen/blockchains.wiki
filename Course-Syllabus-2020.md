@@ -115,5 +115,3 @@ Dates and topics are subject to change. Reading is assigned on the day specified
 
 12/7/2020: TBD
 **FINAL PROJECT REPORTS DUE 11:59pm TODAY**
-
-12/9/2020: Presentations
