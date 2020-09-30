@@ -48,14 +48,16 @@ Dates and topics are subject to change. Reading is assigned on the day specified
 * [Cloud recording](https://wse.zoom.us/rec/share/E6wphZ5psRWJypAvkQfENVnRpair6qZtO7j71WMTbPKhP7My0x4CidMP5WZaP15c.iyS9MfWsvdt2HwsD?startTime=1600876674000)
 * **Assignment 1 is due Thursday 9/24 at 11:59pm**
 
-9/28/2020: Bitcoin Attacks
+9/28/2020: Ethereum
+* [Cloud recording](https://wse.zoom.us/rec/share/Mgv5psP9LbMN7Q9ylAa19dnXLUrZlnhDpU_xaWV0hoHqpBmg1r3t5ZgZifOEnfcp.1lsk8UZat6NL57VS?startTime=1601308648000)
 
 9/30/2020: Ethereum 1 & Smart Contracts
 * Reading: [Ethereum is a Dark Forest](https://medium.com/@danrobinson/ethereum-is-a-dark-forest-ecc5f0505dff)
 * Reading: [Reverse Engineering CryptoKitties](https://medium.com/@aidobreen/how-does-cryptokitties-co-work-e5071c0abf73)
-* **Assignment 2 is out**
+* [Cloud recording](https://wse.zoom.us/rec/share/_ojqMSpUT-668wjdUqmxuj1RW2hwZFDMkPyw-MyR-1pgefGuLFJPvVuIPZYl114r.fgJaXEOgfpIH_NP3?startTime=1601481374000)
 
 10/5/2020: Ethereum 2 & Smart Contracts
+* **Assignment 2 is out**
 
 10/7/2020: Ethereum 3 & Smart Contracts 
 * **Project groups & Topics due Friday 10/8 11:59pm (one page proposal)**
