@@ -58,6 +58,7 @@ Dates and topics are subject to change. Reading is assigned on the day specified
 
 10/5/2020: Ethereum 2 & Smart Contracts
 * [Cloud recording](https://wse.zoom.us/rec/share/DB5DRGHW7a7kM9ij5QgrAq5Rp1BXY5nwySilcYE4t-S-LaWczjBVhvzGiKKZCBRt.Ypsj8JEkOfaKPaYb?startTime=1601913043000)
+* [Lecture slides](https://github.com/matthewdgreen/blockchains/blob/master/Slides/Lecture7.pdf)
 * **Assignment 2 is out**
 
 10/7/2020: Ethereum 3 & Smart Contracts 
