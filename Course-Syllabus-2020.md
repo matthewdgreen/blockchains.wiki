@@ -57,6 +57,7 @@ Dates and topics are subject to change. Reading is assigned on the day specified
 * [Cloud recording](https://wse.zoom.us/rec/share/_ojqMSpUT-668wjdUqmxuj1RW2hwZFDMkPyw-MyR-1pgefGuLFJPvVuIPZYl114r.fgJaXEOgfpIH_NP3?startTime=1601481374000)
 
 10/5/2020: Ethereum 2 & Smart Contracts
+* [Cloud recording](https://wse.zoom.us/rec/share/DB5DRGHW7a7kM9ij5QgrAq5Rp1BXY5nwySilcYE4t-S-LaWczjBVhvzGiKKZCBRt.Ypsj8JEkOfaKPaYb?startTime=1601913043000)
 * **Assignment 2 is out**
 
 10/7/2020: Ethereum 3 & Smart Contracts 
