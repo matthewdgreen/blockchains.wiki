@@ -19,7 +19,7 @@ First, in `dao.sol` implement a smart contract which has the following data and 
 5. A default `curator`, the creator
 6. `delegateCurator` which the curator can call to change the curator to another address
   this cannot be called while an unsealed proposal exists
-7. `deposit` which can be paid into to gain tokens (saved in `balances` and `totalBalance`) at a one-to-one exchange rate
+7. `deposit` which can be paid into to gain tokens (saved in `balances` and `totalBalance`) at `valuation` exchange rate
 8. `withdraw` which pays eth out at a rate of `valuation` for a specified number of tokens
   - this cannot be called on tokens which are in a proposal
   - this must fail if `balances` or  `totalBalance` are insufficient
