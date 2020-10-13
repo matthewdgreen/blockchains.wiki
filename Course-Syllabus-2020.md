@@ -1,4 +1,4 @@
-Dates and topics are subject to change. Reading is assigned on the day specified, and will be discussed in the following class. All assignments are submitted via Gradescope.
+Dates and topics are subject to change. Reading is assigned on the day specified, and will be discussed in the following class. All assignments are submitted via Gradescope. There is a late day policy of 4 days which you can spread across assignments (this doesn’t count for the project, nor the exams).
 
 8/31/2020: Introduction 
 * Reading: NBFMG Chapter 0
