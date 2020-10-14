@@ -64,8 +64,13 @@ Dates and topics are subject to change. Reading is assigned on the day specified
 10/7/2020: Ethereum 3 & Smart Contracts 
 * **Project groups & Topics due Friday 10/8 11:59pm (one page proposal)**
 
+
 10/12/2020: Ethereum Internals
 * Reading: Anderson, [How are Mappings implemented](https://hackernoon.com/are-ethereum-contracts-vulnerable-to-hash-table-poisoning-attacks-a4d9241e16c4)
+* [Cloud recording](https://wse.zoom.us/rec/share/fxuJm6gIX7muh33pmUgY94QO4UA0l8y484gzOKN97vJfsvhUWHN4rDIQ-IeWkpV8.bXnkLyo1z28btudS?startTime=1602518254000)
+* [Lecture slides](https://github.com/matthewdgreen/blockchains/blob/master/Slides/Lecture8.pdf)
+
+10/14/2020: Mining and Attacks
 
 10/19/2020: Anonymity & Privacy 
 * Reading: [Zerocoin paper](http://zerocoin.org/media/pdf/ZerocoinOakland.pdf)
