@@ -71,6 +71,7 @@ Dates and topics are subject to change. Reading is assigned on the day specified
 * [Lecture slides](https://github.com/matthewdgreen/blockchains/blob/master/Slides/Lecture8.pdf)
 
 10/14/2020: Mining and Attacks
+* [Cloud recording](https://wse.zoom.us/rec/share/a_q8cYTsXffmBUndOoWlhkgUeFDJI4CU4PgX8odOMeAVvyqmdl2FDHygpwmIrvHp.FMvWyYHsE9-Qsr77?startTime=1602691161000)
 
 10/19/2020: Anonymity & Privacy 
 * Reading: [Zerocoin paper](http://zerocoin.org/media/pdf/ZerocoinOakland.pdf)
