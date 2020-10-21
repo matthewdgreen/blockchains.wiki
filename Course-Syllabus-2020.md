@@ -87,19 +87,20 @@ Dates and topics are subject to change. Reading is assigned on the day specified
 * Optional reading: [Zero knowledge proofs, an illustrated primer (blog post)](https://blog.cryptographyengineering.com/2014/11/27/zero-knowledge-proofs-illustrated-primer/)
 * **Assignment 2 is due 10/15 by 11:59pm**
 
-10/26/2020: Scaling cryptocurrencies I (payment channels, state channels) (AJ)
-* Reading: NBFMG Chapter 8
-
-10/28/2020: Guest lecture: Ted Yin, Avalanche Labs
+10/26/2020: Guest lecture: Ted Yin, Avalanche Labs
+* Reading; [Snowflake to Avalanche](https://ipfs.io/ipfs/QmUy4jh5mGNZvLkjies1RWM4YuvJh5o2FYopNPVYwrRVGV)
 * Reading: [Algorand](https://people.csail.mit.edu/nickolai/papers/gilad-algorand-eprint.pdf)
+
+
+10/28/2020: Scaling cryptocurrencies I (payment channels, state channels) (AJ)
 * Reading: [Micali's Byzantine Agreement](https://people.csail.mit.edu/silvio/Selected%20Scientific%20Papers/Distributed%20Computation/BYZANTYNE%20AGREEMENT%20MADE%20TRIVIAL.pdf)
+* Reading: NBFMG Chapter 8
 
 11/2/2020: Scaling cryptocurrencies II (sharding, alternative blockchains) 
 * Reading: [Poon, Dryja: Lightning Network](https://lightning.network/lightning-network-paper.pdf)
 * Reading: [Pass, Shi: Thunderella](https://eprint.iacr.org/2017/913.pdf)
 
 11/4/2020: Scaling cryptocurrencies III (rollup)
-* Reading: [Snowflake to Avalanche](https://ipfs.io/ipfs/QmUy4jh5mGNZvLkjies1RWM4YuvJh5o2FYopNPVYwrRVGV)
 
 11/9/2020: Alternative Mining Puzzles 
 * **Project midterm progress report due 10/30, 11:59pm**
