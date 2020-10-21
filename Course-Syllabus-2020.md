@@ -73,12 +73,14 @@ Dates and topics are subject to change. Reading is assigned on the day specified
 10/14/2020: Mining and Attacks
 * [Cloud recording](https://wse.zoom.us/rec/share/a_q8cYTsXffmBUndOoWlhkgUeFDJI4CU4PgX8odOMeAVvyqmdl2FDHygpwmIrvHp.FMvWyYHsE9-Qsr77?startTime=1602691161000)
 
-10/19/2020: Anonymity & Privacy 
+10/19/2020: Alternative Mining Puzzles
 * Reading: [Zerocoin paper](http://zerocoin.org/media/pdf/ZerocoinOakland.pdf)
 * Reading: [Maxwell: CoinJoin](https://bitcointalk.org/index.php?topic=279249.0)
 * Optional reading: [CoinJoin precursors](https://bitcointalk.org/index.php?topic=150681.0)
+* [Cloud recording](https://wse.zoom.us/rec/share/U3gQmGj0yAjBSpcc5iaSDwEIGauGu--zbffH6Xb7KPtUWHEpK7BNvHQ7knHOAF6P.6wRIVfTAx4xERMKQ?startTime=1603122967000)
+* [Lecture slides](https://github.com/matthewdgreen/blockchains/blob/master/Slides/Lecture9.pdf)
 
-10/21/2020: Anonymity & Privacy II 
+10/21/2020: Anonymity & Privacy I
 * Reading: [Transaction tracing in Ransomware Payments](https://arxiv.org/pdf/1804.04080.pdf)
 * Reading: [Ethereum Sharding FAQ](https://github.com/ethereum/wiki/wiki/Sharding-FAQs)
 * Optional reading: [TumbleBit](https://eprint.iacr.org/2016/575.pdf)
