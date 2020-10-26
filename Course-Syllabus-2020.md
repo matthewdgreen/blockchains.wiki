@@ -85,6 +85,8 @@ Dates and topics are subject to change. Reading is assigned on the day specified
 * Reading: [Ethereum Sharding FAQ](https://github.com/ethereum/wiki/wiki/Sharding-FAQs)
 * Optional reading: [TumbleBit](https://eprint.iacr.org/2016/575.pdf)
 * Optional reading: [Zero knowledge proofs, an illustrated primer (blog post)](https://blog.cryptographyengineering.com/2014/11/27/zero-knowledge-proofs-illustrated-primer/)
+* [Cloud recording](https://wse.zoom.us/rec/share/NszQt5tM3R_gKotLUmFH-hjZnI09z42PhD2NWrJM2EllIBhjk5-JGSbEVw5t-Cpw.dHMgnFXILmBUd-N1?startTime=1603295727000)
+* [Lecture slides](https://github.com/matthewdgreen/blockchains/blob/master/Slides/Lecture10.pdf)
 * **Assignment 2 is due 10/15 by 11:59pm**
 
 10/26/2020: Guest lecture: Ted Yin, Avalanche Labs
