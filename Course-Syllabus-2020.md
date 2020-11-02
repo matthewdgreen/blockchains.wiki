@@ -92,10 +92,12 @@ Dates and topics are subject to change. Reading is assigned on the day specified
 10/26/2020: Guest lecture: Ted Yin, Avalanche Labs
 * Reading; [Snowflake to Avalanche](https://ipfs.io/ipfs/QmUy4jh5mGNZvLkjies1RWM4YuvJh5o2FYopNPVYwrRVGV)
 * Reading: [Algorand](https://people.csail.mit.edu/nickolai/papers/gilad-algorand-eprint.pdf)
-
+* [Cloud recording](https://wse.zoom.us/rec/share/qw6oDksAiy-Ug3yAHgcOSePF7UvyXps9Ym_wjP_pNJrCI3aeiEfW2XYC8Z-lqJSc.VgyGscQsc3U4nTZw?startTime=1603727434000)
+* [Lecture slides](https://github.com/matthewdgreen/blockchains/blob/master/Slides/nextgen-jhu-2020.pdf)
 
 10/28/2020: Scaling cryptocurrencies I (payment channels, state channels) (AJ)
 * Reading: [Micali's Byzantine Agreement](https://people.csail.mit.edu/silvio/Selected%20Scientific%20Papers/Distributed%20Computation/BYZANTYNE%20AGREEMENT%20MADE%20TRIVIAL.pdf)
+* [Cloud recording](https://wse.zoom.us/rec/share/GsUvx2Zyx7hb2U9BXnhh2RXKcsP9VoJlI4g4LzdTE4yccoG6i05PR8SiexbkTZi3.oQ8sXPjM3fuLgT4b?startTime=1603900741000)
 * Reading: NBFMG Chapter 8
 
 11/2/2020: Scaling cryptocurrencies II (sharding, alternative blockchains) 
