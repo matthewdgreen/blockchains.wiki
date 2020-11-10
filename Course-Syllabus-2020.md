@@ -104,28 +104,32 @@ Dates and topics are subject to change. Reading is assigned on the day specified
 * Reading: [Poon, Dryja: Lightning Network](https://lightning.network/lightning-network-paper.pdf)
 * Reading: [Pass, Shi: Thunderella](https://eprint.iacr.org/2017/913.pdf)
 
-11/4/2020: Scaling cryptocurrencies III (rollup)
+11/4/2020: Guest lecture: Dr Jing Chen, Algorand
+* Cloud recording on Piazza
 
-11/9/2020: Alternative Mining Puzzles 
-* **Project midterm progress report due 10/30, 11:59pm**
+11/9/2020: Privacy and Anonymity II
+* **Project midterm progress report due 11/11, 11:59pm**
 
 11/11/2020: Proof of stake 
 * Reading: [Secure Computation with Penalties](https://eprint.iacr.org/2014/129.pdf)
 * Reading: [Fairness from Public Bulletin Boards](https://eprint.iacr.org/2017/1091.pdf)
-* **Assignment 3 is out**
+* **Assignment 3 is out on 11/12/2020**
 
 11/18/2020: Blockchains applications I 
 * Reading: NBFMG Chapter 9
 
-11/23/2020: Blockchains applications II
+11/23/2020: Thanksgiving break, no class
+* ASSIGNMENT 3 DUE TODAY AT 11:590 
 
-11/25/2020: Blockchain disasters 
+11/25/2020: Thanksgiving break, no class
+
+11/30/2020: TBD
 * Reading: [Proofs of Space](https://eprint.iacr.org/2013/796.pdf)
 * Reading: [Chia](https://www.chia.net/)
 
-11/30/2020: TBD
-
 12/2/2020: TBD
 
-12/7/2020: TBD
+12/7/2020: Project presentations
+
+12/9/2020: Project presentations
 **FINAL PROJECT REPORTS DUE 11:59pm TODAY**
