@@ -109,6 +109,7 @@ Dates and topics are subject to change. Reading is assigned on the day specified
 
 11/9/2020: Privacy and Anonymity II
 * **Project midterm progress report due 11/11, 11:59pm**
+* [Cloud recording](https://wse.zoom.us/rec/share/VUmYC9qbXenLNFAT4MvN1Gj27_b7mJhmZOsM2jIn94Ke9qp2d4ZTm94sHr6TyE9v.dLS6kTQ_NS6zBv37?startTime=1604940703000)
 
 11/11/2020: Proof of stake 
 * Reading: [Secure Computation with Penalties](https://eprint.iacr.org/2014/129.pdf)
