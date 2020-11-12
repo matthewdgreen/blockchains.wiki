@@ -1,6 +1,7 @@
 # Assignment 3
 
 Out: 12 November 2020
+
 Due: 23 November 2020 - 11:59pm
 
 1.  **Beyond Proof-of-Work.** Recall the Avalanche protocol, and the
