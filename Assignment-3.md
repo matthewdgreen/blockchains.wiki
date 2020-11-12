@@ -31,7 +31,7 @@ Due: 23 November 2020 - 11:59pm
     controls the other. As before, an observer cannot tell which is
     which. They use Y,Z,W as the final shuffled coins.
 
-    
+    ![Mixer](https://github.com/matthewdgreen/blockchains/raw/master/Mixer.png)
 
     1.  What is the anonymity set for Z?
 
