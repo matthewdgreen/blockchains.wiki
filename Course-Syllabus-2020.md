@@ -114,7 +114,7 @@ Dates and topics are subject to change. Reading is assigned on the day specified
 11/11/2020: Proof of stake 
 * Reading: [Secure Computation with Penalties](https://eprint.iacr.org/2014/129.pdf)
 * Reading: [Fairness from Public Bulletin Boards](https://eprint.iacr.org/2017/1091.pdf)
-* **Assignment 3 is out on 11/12/2020**
+* **[Assignment 3](https://github.com/matthewdgreen/blockchains/wiki/Assignment-3) is out on 11/12/2020**
 
 11/18/2020: Blockchains applications I 
 * Reading: NBFMG Chapter 9
