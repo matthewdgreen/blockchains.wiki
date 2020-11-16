@@ -103,6 +103,7 @@ Dates and topics are subject to change. Reading is assigned on the day specified
 11/2/2020: Scaling cryptocurrencies II (sharding, alternative blockchains) 
 * Reading: [Poon, Dryja: Lightning Network](https://lightning.network/lightning-network-paper.pdf)
 * Reading: [Pass, Shi: Thunderella](https://eprint.iacr.org/2017/913.pdf)
+* [Cloud recording](https://wse.zoom.us/rec/share/6d2oqNvd07Vxsgj4zcYVhIiBKc2eBp0tSkj_Qpf3yUuoLW-Wvt2KnNCsLFl4ZAbc.mP1XEVuhwmND6z2Z?startTime=1604335379000)
 
 11/4/2020: Guest lecture: Dr Jing Chen, Algorand
 * Cloud recording on Piazza
@@ -115,6 +116,7 @@ Dates and topics are subject to change. Reading is assigned on the day specified
 * Reading: [Secure Computation with Penalties](https://eprint.iacr.org/2014/129.pdf)
 * Reading: [Fairness from Public Bulletin Boards](https://eprint.iacr.org/2017/1091.pdf)
 * **[Assignment 3](https://github.com/matthewdgreen/blockchains/wiki/Assignment-3) is out on 11/12/2020**
+* [Cloud recording](https://wse.zoom.us/rec/share/R8g4ggaj7fnoNXU6bX9Gld9uuu_k8_WFDUOpu-YmFut80LAX5FVcFsjxdLaYfdbk.7f941Wd1MHmJhtq5?startTime=1605113876000)
 
 11/18/2020: Blockchains applications I 
 * Reading: NBFMG Chapter 9
