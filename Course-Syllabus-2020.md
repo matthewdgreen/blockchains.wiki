@@ -118,7 +118,8 @@ Dates and topics are subject to change. Reading is assigned on the day specified
 * **[Assignment 3](https://github.com/matthewdgreen/blockchains/wiki/Assignment-3) is out on 11/12/2020**
 * [Cloud recording](https://wse.zoom.us/rec/share/R8g4ggaj7fnoNXU6bX9Gld9uuu_k8_WFDUOpu-YmFut80LAX5FVcFsjxdLaYfdbk.7f941Wd1MHmJhtq5?startTime=1605113876000)
 
-11/18/2020: Blockchains applications I 
+11/16/2020: Blockchains applications I 
+* [Cloud recording](https://wse.zoom.us/rec/share/U_ztcIkjXIa9-2kR8Fcuuj42MSfzI7wDUWsEh28J9L1FVdSEb98tLvmW0C3knSuN.vnr0Q0y2CwH4xEoH?startTime=1605545829000)
 * Reading: NBFMG Chapter 9
 
 11/23/2020: Thanksgiving break, no class
