@@ -127,11 +127,14 @@ Dates and topics are subject to change. Reading is assigned on the day specified
 
 11/25/2020: Thanksgiving break, no class
 
-11/30/2020: TBD
+11/30/2020: Ethereum / Scaling
 * Reading: [Proofs of Space](https://eprint.iacr.org/2013/796.pdf)
 * Reading: [Chia](https://www.chia.net/)
+* [Cloud recording](https://wse.zoom.us/rec/share/fITBL2ftruOSwNjaW-R3aE0JWKYW87mEZdlzpeFZWPQFN5LhncexWx8ghfXOFZs6.JAF7YFUV6Bwf8gNP?startTime=1606755136000)
+* [Lecture slides](https://github.com/matthewdgreen/blockchains/blob/master/Slides/Lecture15.pdf)
 
-12/2/2020: TBD
+12/2/2020: Project presentations
+* [Cloud recording](https://wse.zoom.us/rec/share/kSzTQzzqhGz7ZalUMIu_TZVe5IPOl4PspjP76wPl549_5RNlJHh2iwxyPu0fG20K.7dHPaR9UiOEbBg8h?startTime=1606928129000)
 
 12/7/2020: Project presentations
 
