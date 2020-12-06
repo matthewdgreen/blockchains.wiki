@@ -140,4 +140,4 @@ Dates and topics are subject to change. Reading is assigned on the day specified
 
 12/9/2020: **No class (JHU is on a Thursday schedule)**
 
-**FINAL PROJECT REPORTS DUE 11:59pm TODAY**
+**FINAL PROJECT DELIVERABLES DUE 11:59pm ET DECEMBER 14 VIA GRADESCOPE**
