@@ -136,7 +136,8 @@ Dates and topics are subject to change. Reading is assigned on the day specified
 12/2/2020: Project presentations
 * [Cloud recording](https://wse.zoom.us/rec/share/kSzTQzzqhGz7ZalUMIu_TZVe5IPOl4PspjP76wPl549_5RNlJHh2iwxyPu0fG20K.7dHPaR9UiOEbBg8h?startTime=1606928129000)
 
-12/7/2020: Project presentations
+12/7/2020: Project presentations II
+* [Cloud recording](https://wse.zoom.us/rec/share/CQsDFYx5w77mKFSDNnNOA7l4i8mGzzaU2dv4dqA6V069VFtSgMzY10k5LybuncC4.24xx2ERzWsOLDvbm?startTime=1607359827000)
 
 12/9/2020: **No class (JHU is on a Thursday schedule)**
 
