@@ -122,6 +122,9 @@ Dates and topics are subject to change. Reading is assigned on the day specified
 * [Cloud recording](https://wse.zoom.us/rec/share/U_ztcIkjXIa9-2kR8Fcuuj42MSfzI7wDUWsEh28J9L1FVdSEb98tLvmW0C3knSuN.vnr0Q0y2CwH4xEoH?startTime=1605545829000)
 * Reading: NBFMG Chapter 9
 
+11/18/2020:
+* [Cloud recording](https://wse.zoom.us/rec/share/rfxn_A2aIzdVLUgiLvnsKgxtMBJPNpY808wo_q00Ql7jMZ4fv4MIfjUV6gJJeugG.XwNmGcfXDk2oWs-m?startTime=1605718555000)
+
 11/23/2020: Thanksgiving break, no class
 * ASSIGNMENT 3 DUE TODAY AT 11:590 
 
